@@ -17,7 +17,17 @@ Welcome to the 7376212CB127 wiki!
 ![Screenshot (404)](https://github.com/LaksitaSenthilkumar/7376212CB127/assets/96697996/f11eac55-23a6-4fb9-8a32-e90c93d3caaf)
 10.hyperlink is generated(http://localhost:8080/helloworld)
 ![Screenshot (405)](https://github.com/LaksitaSenthilkumar/7376212CB127/assets/96697996/c1bc1ed2-0357-4e4a-8955-3cc5a8fd2d67)
-11.
+11.//hello world
+![Screenshot (406)](https://github.com/LaksitaSenthilkumar/7376212CB127/assets/96697996/e129d889-18aa-486a-b04f-ecb9d999c5a8)
+12.//your name
+![Screenshot (407)](https://github.com/LaksitaSenthilkumar/7376212CB127/assets/96697996/0557d627-f3cb-4b22-a948-f5ffd6f85f62)
+13.//register number
+![Screenshot (408)](https://github.com/LaksitaSenthilkumar/7376212CB127/assets/96697996/eba55b1c-632d-4788-9b52-51408473499a)
+14.//your department
+![Screenshot (409)](https://github.com/LaksitaSenthilkumar/7376212CB127/assets/96697996/3e3ba951-b700-4985-ae1a-4c30e5eaa28a)
+15.//your favourite colour
+![Screenshot (410)](https://github.com/LaksitaSenthilkumar/7376212CB127/assets/96697996/3d1c8b48-d656-48e1-ac46-4908afd87a65)
+
 
 
 
