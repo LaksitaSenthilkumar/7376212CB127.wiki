@@ -34,6 +34,10 @@ Welcome to the 7376212CB127 wiki!
 ![Screenshot (413)](https://github.com/LaksitaSenthilkumar/7376212CB127/assets/96697996/ed1a45a6-635e-47ec-919e-548aa955b16c)
 13.CREATED A NEW DOCKERFILE
 ![Screenshot (414)](https://github.com/LaksitaSenthilkumar/7376212CB127/assets/96697996/5f76ac3a-ecae-4783-90bf-ed2866ebe30a)
+14.COMPRESSED DOCKER IMAGE WITH LESS SIZE
+![Screenshot (415)](https://github.com/LaksitaSenthilkumar/7376212CB127/assets/96697996/8e4bc26a-1aac-4ec8-a23c-86ead2668424)
+15.PUSHING DOCKER IMAGE TO THE DOCKER HUB ---> logged in to docker ---> tagged the image with my username ---> push the image
+![Screenshot (416)](https://github.com/LaksitaSenthilkumar/7376212CB127/assets/96697996/de16cbaa-4253-4da6-bde6-036c83e0bde1)
 
 
 
