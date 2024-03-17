@@ -14,8 +14,9 @@ Welcome to the 7376212CB127 wiki!
 ![Screenshot (402)](https://github.com/LaksitaSenthilkumar/7376212CB127/assets/96697996/21b5b162-439f-4239-bd6b-56a1f396e0e4)
 8.Created a folder http-server and a file named main.go
 9.Installed and created modules using comment line go mod init hellogohttp/m/v2
+
 ![Screenshot (404)](https://github.com/LaksitaSenthilkumar/7376212CB127/assets/96697996/f11eac55-23a6-4fb9-8a32-e90c93d3caaf)
-10.hyperlink is generated(http://localhost:8080/helloworld)
+10.hyperlink is generated(http://localhost:8080/helloworld
 ![Screenshot (405)](https://github.com/LaksitaSenthilkumar/7376212CB127/assets/96697996/c1bc1ed2-0357-4e4a-8955-3cc5a8fd2d67)
 11.//hello world
 ![Screenshot (406)](https://github.com/LaksitaSenthilkumar/7376212CB127/assets/96697996/e129d889-18aa-486a-b04f-ecb9d999c5a8)
@@ -27,6 +28,12 @@ Welcome to the 7376212CB127 wiki!
 ![Screenshot (409)](https://github.com/LaksitaSenthilkumar/7376212CB127/assets/96697996/3e3ba951-b700-4985-ae1a-4c30e5eaa28a)
 15.//your favourite colour
 ![Screenshot (410)](https://github.com/LaksitaSenthilkumar/7376212CB127/assets/96697996/3d1c8b48-d656-48e1-ac46-4908afd87a65)
+11.CREATED A DOCKERFILE TO DOCKERIZE THE CONTAINER FOR OUR APPLICATION
+![Screenshot (412)](https://github.com/LaksitaSenthilkumar/7376212CB127/assets/96697996/a5a5e3d8-100c-4e37-86b1-b0d763e6497f)
+12.SIZE OF THE IMAGE BEFORE COMPRESSING
+![Screenshot (413)](https://github.com/LaksitaSenthilkumar/7376212CB127/assets/96697996/ed1a45a6-635e-47ec-919e-548aa955b16c)
+13.CREATED A NEW DOCKERFILE
+![Screenshot (414)](https://github.com/LaksitaSenthilkumar/7376212CB127/assets/96697996/5f76ac3a-ecae-4783-90bf-ed2866ebe30a)
 
 
 
