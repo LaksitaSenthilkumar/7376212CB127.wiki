@@ -40,7 +40,11 @@ Welcome to the 7376212CB127 wiki!
 ![Screenshot (416)](https://github.com/LaksitaSenthilkumar/7376212CB127/assets/96697996/de16cbaa-4253-4da6-bde6-036c83e0bde1)
 16.DOCKER HUB
 ![Screenshot (417)](https://github.com/LaksitaSenthilkumar/7376212CB127/assets/96697996/dde6560e-9769-4d01-be68-cc9c7821d664)
-17.
+17.to push the code to github
+![Screenshot (419)](https://github.com/LaksitaSenthilkumar/7376212CB127/assets/96697996/08af39e1-e9a2-420c-834d-b0d20bc7ed62)
+18.PUSHED IN GIT HUB
+![Screenshot (418)](https://github.com/LaksitaSenthilkumar/7376212CB127/assets/96697996/e5a419b8-34b2-4e51-b7b8-3c0d7eb85788)
+
 
 
 
